@@ -7,16 +7,18 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 * EXPLICACIÓN DEL CÓDIGO
 
 Para empezar tenemos cuatro librerías usadas:<stdio.h>, <stdlib.h>, <string.h>, define nombre.
+
 Tras las librerías tenemos dos struct uno nombre y otro pregunta 
+
 Uso de cuatro funciones tipo void, que son las siguientes:
 
-   void comenzar_con_examen(Pregunta* preguntas);
+   void llenar_estructuras(Pregunta* pregunta);  Se podría considerar esta función como la más importante dado que esta es la que se encarga de transformar el fichero con las preguntas en una estructura para poder manejarlas
 
-   void comenzar_examen_por_temas(Pregunta* preguntas);
+   void comenzar_con_examen(Pregunta* preguntas);  Esta función lleva acabo la de poner en aleatorio diez preguntas de los cinco temas
 
-   void ver_preguntas_tema_concreto(Pregunta* preguntas);
+   void comenzar_examen_por_temas(Pregunta* preguntas);   En esta función se elige un tema especifico
 
-   void llenar_estructuras(Pregunta* preguntas);
+   void ver_preguntas_tema_concreto(Pregunta* preguntas);  Esta otra función se encarga  de dar visual de las preguntas que hay dentro de cada tema
 
 
 
