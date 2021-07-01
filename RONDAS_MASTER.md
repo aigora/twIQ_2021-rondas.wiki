@@ -9,7 +9,7 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 
 * Diagrama de funcionamiento
 
-https://github.com/aigora/twIQ_2021-rondas/blob/master/img/Flujograma.png
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/Flujograma.png)
 
 * FUNCIONAMIENTO DEL PROGRMA 
 1.Menú principal donde tienes 4 opciones.
