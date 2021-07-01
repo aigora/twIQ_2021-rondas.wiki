@@ -70,6 +70,8 @@ Para empezar tenemos tres librerías usadas:<stdio.h>, <stdlib.h>, <string.h>, d
 
 Tras las librerías tenemos dos struct uno nombre y otro pregunta.
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/B.PNG)
+
 Uso de cuatro funciones tipo void, que son las siguientes:
 
    void llenar_estructuras(Pregunta* pregunta);  Se podría considerar esta función como la más importante dado que esta es la que se encarga de transformar el fichero con las preguntas en una estructura para poder manejarlas.
