@@ -14,6 +14,7 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 ***FUNCIONAMIENTO DEL PROGRMA*** 
 
 1.Menú principal donde tienes 4 opciones.
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/intro.PNG)
 
 
 ***EXPLICACIÓN DEL CÓDIGO***
