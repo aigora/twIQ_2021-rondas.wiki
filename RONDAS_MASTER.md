@@ -88,7 +88,7 @@ Uso de cuatro funciones tipo void, que son las siguientes:
 
    void ver_preguntas_tema_concreto(Pregunta* preguntas);  Esta otra función se encarga  de dar visual de las preguntas que hay dentro de cada tema.
 
-
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/F.PNG)
 
 También cabe destacar la utilización de un recurso llamado "op" que permite sin tener que enumerar de seguido las preguntas de todos los temas poder solo enumerarlas del 1 al 10. Por ejemplo no habría que enumerar del tema dos la pregunta 1 como la 11 ni la pregunta 10 como la 20. 
 
