@@ -36,11 +36,15 @@ Comienzan el examen con preguntas aleatorias.
 
 Si se teclea incorrectamente se podrá volver a elegir la opción a, b, c, d.
 
-*Opción 2.
+* Opción 2.
 
 Comienza el examen con las preguntas en orden del tema que se haya escogido
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/3.PNG)
+
+Las preguntas salen en orden.
+
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/4.PNG)
 
 *Resultado.
 
