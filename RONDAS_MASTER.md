@@ -46,9 +46,16 @@ Las preguntas salen en orden.
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/4.PNG)
 
-*Resultado.
+* Resultado.
 
-Saldrá tu resultado final con tu nombre
+Saldrá tu resultado final con tu nombre ya sea de la opción 1 o 2.
+
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/2.PNG)
+
+* Opción 3.
+
+En esta parte solo puedes ver la preguntas.
+
 
 
 ***EXPLICACIÓN DEL CÓDIGO***
