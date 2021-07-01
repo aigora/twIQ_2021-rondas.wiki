@@ -80,8 +80,10 @@ Uso de cuatro funciones tipo void, que son las siguientes:
 
    void comenzar_con_examen(Pregunta* preguntas);  Esta función lleva acabo la de poner en aleatorio diez preguntas de los cinco temas.
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/D.PNG)
 
    void comenzar_examen_por_temas(Pregunta* preguntas);   En esta función se elige un tema especifico.
+
 
 
    void ver_preguntas_tema_concreto(Pregunta* preguntas);  Esta otra función se encarga  de dar visual de las preguntas que hay dentro de cada tema.
