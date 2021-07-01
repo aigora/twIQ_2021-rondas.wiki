@@ -28,6 +28,11 @@ Solo en la opción 1 y 2 puedes ponerte el nombre que deseas.
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/nom.PNG)
 
+* Opción 1 
+Comienzan el examen con preguntas aleatorias.
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/1.PNG)
+Si se teclea incorrectamente se podrá volver a elegir la opción a, b, c, d.
+
 
 ***EXPLICACIÓN DEL CÓDIGO***
 
