@@ -40,6 +40,12 @@ Si se teclea incorrectamente se podrá volver a elegir la opción a, b, c, d.
 
 Comienza el examen con las preguntas en orden del tema que se haya escogido
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/3.PNG)
+
+*Resultado.
+
+Saldrá tu resultado final con tu nombre
+
 
 ***EXPLICACIÓN DEL CÓDIGO***
 
