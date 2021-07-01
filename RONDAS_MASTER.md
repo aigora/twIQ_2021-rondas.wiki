@@ -7,6 +7,10 @@ El usuario puede elegir entre 3 opciones, la primera consiste en preguntas aleat
 De las opciones dos primaras opciones el usuario será evaluado con una nota de cero a diez, tras responder a estas, según si acierta las respuestas.
 Cabe destacar que seria fácil añadir mas código a este programa dado que esta optimizado para poder hacerse y añadir más temario.
 
+* Diagrama de funcionamiento
+
+
+
 * FUNCIONAMIENTO DEL PROGRMA 
 1.Menú principal donde tienes 4 opciones.
 
