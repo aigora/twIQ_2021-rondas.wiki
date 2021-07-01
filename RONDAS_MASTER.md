@@ -15,7 +15,7 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 1.Menú principal donde tienes 4 opciones.
 
 
-* EXPLICACIÓN DEL CÓDIGO
+***EXPLICACIÓN DEL CÓDIGO***
 
 Para empezar tenemos cuatro librerías usadas:<stdio.h>, <stdlib.h>, <string.h>, define nombre.
 
