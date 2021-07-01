@@ -84,9 +84,10 @@ Uso de cuatro funciones tipo void, que son las siguientes:
 
    void comenzar_examen_por_temas(Pregunta* preguntas);   En esta función se elige un tema especifico.
 
-
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/E.PNG)
 
    void ver_preguntas_tema_concreto(Pregunta* preguntas);  Esta otra función se encarga  de dar visual de las preguntas que hay dentro de cada tema.
+
 
 
 También cabe destacar la utilización de un recurso llamado "op" que permite sin tener que enumerar de seguido las preguntas de todos los temas poder solo enumerarlas del 1 al 10. Por ejemplo no habría que enumerar del tema dos la pregunta 1 como la 11 ni la pregunta 10 como la 20. 
