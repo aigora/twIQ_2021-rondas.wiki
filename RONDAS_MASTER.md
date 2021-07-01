@@ -1,4 +1,4 @@
-* Bienvenidos a Rondas_Master
+***Bienvenidos a Rondas_Master***
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/logo.PNG)
 
@@ -7,11 +7,11 @@ El usuario puede elegir entre 3 opciones, la primera consiste en preguntas aleat
 De las opciones dos primaras opciones el usuario será evaluado con una nota de cero a diez, tras responder a estas, según si acierta las respuestas.
 Cabe destacar que seria fácil añadir mas código a este programa dado que esta optimizado para poder hacerse y añadir más temario.
 
-* Diagrama de funcionamiento
+***Diagrama de funcionamiento***
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/Flujograma.png)
 
-* FUNCIONAMIENTO DEL PROGRMA 
+***FUNCIONAMIENTO DEL PROGRMA*** 
 1.Menú principal donde tienes 4 opciones.
 
 
@@ -33,6 +33,6 @@ Uso de cuatro funciones tipo void, que son las siguientes:
 
 También cabe destacar la utilización de un recurso llamado "op" que permite sin tener que enumerar de seguido las preguntas de todos los temas poder solo enumerarlas del 1 al 10. Por ejemplo no habría que enumerar del tema dos la pregunta 1 como la 11 ni la pregunta 10 como la 20. 
 
-* RECURSOS ALTERNATIVOS NO DADOS EN CLASE
+***RECURSOS ALTERNATIVOS NO DADOS EN CLASE***
 
 También se han utilizado punteros en este código
