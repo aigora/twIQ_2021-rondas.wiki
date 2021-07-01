@@ -56,6 +56,8 @@ Saldrá tu resultado final con tu nombre ya sea de la opción 1 o 2.
 
 En esta parte solo puedes ver la preguntas.
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/5.PNG)
+
 
 
 ***EXPLICACIÓN DEL CÓDIGO***
