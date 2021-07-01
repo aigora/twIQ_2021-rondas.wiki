@@ -16,6 +16,11 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 1.Menú principal donde tienes 4 opciones.
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/intro.PNG)
 
+Opción 1: saldrán diez cuestiones aleatorias tomadas de los 5 temas.
+Opción 2: podrás elegir el tema en el que te quieres evaluar con 10 cuestiones por cada tema.
+Opción 3: aquí puedes leer solamente las cuestiones de cada tema.
+Opción 4: salir del programa.
+
 
 ***EXPLICACIÓN DEL CÓDIGO***
 
