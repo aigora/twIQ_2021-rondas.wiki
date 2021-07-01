@@ -11,7 +11,7 @@ Cabe destacar que seria fácil añadir mas código a este programa dado que esta
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/Flujograma.png)
 
-***FUNCIONAMIENTO DEL PROGRMA*** 
+***FUNCIONAMIENTO DEL PROGRAMA*** 
 
 1.Menú principal donde tienes 4 opciones.
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/intro.PNG)
@@ -64,7 +64,9 @@ En esta parte solo puedes ver la preguntas.
 
 ***EXPLICACIÓN DEL CÓDIGO***
 
-Para empezar tenemos cuatro librerías usadas:<stdio.h>, <stdlib.h>, <string.h>, define nombre.
+Para empezar tenemos tres librerías usadas:<stdio.h>, <stdlib.h>, <string.h>, define nombre.
+
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/A.PNG)
 
 Tras las librerías tenemos dos struct uno nombre y otro pregunta.
 
