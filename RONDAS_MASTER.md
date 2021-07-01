@@ -58,6 +58,8 @@ En esta parte solo puedes ver la preguntas.
 
 ![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/5.PNG)
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/6.PNG)
+
 
 
 ***EXPLICACIÓN DEL CÓDIGO***
