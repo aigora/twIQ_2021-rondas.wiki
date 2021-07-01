@@ -24,6 +24,10 @@ Opción 3: aquí puedes leer solamente las cuestiones de cada tema.
 
 Opción 4: salir del programa.
 
+Solo en la opción 1 y 2 puedes ponerte el nombre que deseas.
+
+https://github.com/aigora/twIQ_2021-rondas/blob/master/img/nom.PNG
+
 
 ***EXPLICACIÓN DEL CÓDIGO***
 
