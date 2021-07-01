@@ -76,11 +76,16 @@ Uso de cuatro funciones tipo void, que son las siguientes:
 
    void llenar_estructuras(Pregunta* pregunta);  Se podría considerar esta función como la más importante dado que esta es la que se encarga de transformar el fichero con las preguntas en una estructura para poder manejarlas.
 
+![](https://github.com/aigora/twIQ_2021-rondas/blob/master/img/C.PNG)
+
    void comenzar_con_examen(Pregunta* preguntas);  Esta función lleva acabo la de poner en aleatorio diez preguntas de los cinco temas.
+
 
    void comenzar_examen_por_temas(Pregunta* preguntas);   En esta función se elige un tema especifico.
 
+
    void ver_preguntas_tema_concreto(Pregunta* preguntas);  Esta otra función se encarga  de dar visual de las preguntas que hay dentro de cada tema.
+
 
 También cabe destacar la utilización de un recurso llamado "op" que permite sin tener que enumerar de seguido las preguntas de todos los temas poder solo enumerarlas del 1 al 10. Por ejemplo no habría que enumerar del tema dos la pregunta 1 como la 11 ni la pregunta 10 como la 20. 
 
